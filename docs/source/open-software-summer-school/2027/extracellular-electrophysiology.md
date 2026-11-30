@@ -35,7 +35,7 @@ common median referencing), sorting (e.g. [kilosort4](https://github.com/MouseLa
 **Preprocessing**
 
 We will extend the initial, simple pipeline by exploring:
-* Advanced preprocessing methods (e.g. [IBL white paper](https://figshare.com/articles/online_resource/Spike_sorting_pipeline_for_the_International_Brain_Laboratory/19705522)), including for for assessing raw data quality
+* Advanced preprocessing methods (e.g. [IBL white paper](https://figshare.com/articles/online_resource/Spike_sorting_pipeline_for_the_International_Brain_Laboratory/19705522)), including for assessing raw data quality
 * The theory behind the applied preprocessing steps
 * Concatenating recordings for multi-session studies
 
