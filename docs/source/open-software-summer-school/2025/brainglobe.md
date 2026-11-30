@@ -22,7 +22,7 @@ We will work through the following hands-on tutorials using BrainGlobe's `napari
 - Segmenting structures in whole brain microscopy images with `brainglobe-segmentation`
 - Detecting cells in large 3D images with `cellfinder`
 - Analysing cell positions in atlas space with `brainmapper`
-- Visualisation of data in atlas space with `brainrender` and brainrender-napari`
+- Visualisation of data in atlas space with `brainrender` and `brainrender-napari`
 
 __Wednesday morning:__
 We will introduce BrainGlobe's more advanced interfaces, including 
