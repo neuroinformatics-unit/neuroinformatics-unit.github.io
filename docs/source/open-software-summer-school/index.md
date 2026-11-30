@@ -110,7 +110,7 @@ materials and exercises will be shared with participants, and OSSS instructors w
 of at least four hours per week for the four weeks leading up to the summer school.**
 
 ## Fees and financial support
-- **Academic or self funding**: £450 per week
+- **Academic or self-funding**: £450 per week
 - **Industry**: £900 per week
 
 Fees include all materials needed, and lunch/refreshments each day.
@@ -192,7 +192,7 @@ It welcomed 51 attendees from 16 countries.
 
 ## Questions?
 Please ask on our [Zulip chat](https://neuroinformatics.zulipchat.com/#narrow/channel/542225-Open-Software-Summer-School),
-or <a href="mailto:adam.tyson@ucl.ac.uk ?subject=Open Software Summer School">email Adam Tyson</a>.
+or <a href="mailto:adam.tyson@ucl.ac.uk?subject=Open Software Summer School">email Adam Tyson</a>.
 
 ## Supported by
 
