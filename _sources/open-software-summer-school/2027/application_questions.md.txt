@@ -16,11 +16,11 @@ Please be aware that we will only accept applications via [this form](https://fo
 - Are you a current Sainsbury Wellcome Centre student or staff member?
 - Why would attending Neuroinformatics Open Software Summer School be beneficial to you and the wider scientific community? Approx 200–500 words.
 - Describe your research and your research field. Approx 200–500 words.
-- Which week 1 tracks (August 9–13) do you wish to attend?
+- Which week 1 track (August 9–13) do you wish to attend?
   - Animals in Motion
   - Large Array Data
   - I do not wish to attend week 1
-- Which week 2 tracks (August 16–20) do you wish to attend?
+- Which week 2 track (August 16–20) do you wish to attend?
   - BrainGlobe
   - Extracellular Electrophysiology
   - I do not wish to attend week 2
