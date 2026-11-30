@@ -56,8 +56,8 @@ correct wheel for Pytorch had to be downloaded. Still, it didn't all work out th
 After some troubleshooting we found the culprit: `conda` was using `pip` from a different 
 environment. `pip` is a package needed to install both Pytorch and SAM-2. Using `pip` from another environment
 can lead to version conflicts between packages from different environments. You can easily 
-check from which environment your `pip` comes from, using the command `which pip`, that will 
-display the path to the package linked to the `pip`command.
+check which environment your `pip` comes from, using the command `which pip`, that will 
+display the path to the package linked to the `pip` command.
 
 
 `ffmpeg` is a command line tool for video manipulation, that is recommended in the [example 
@@ -137,7 +137,7 @@ that could make this step of the workflow easier.
 
 Second, on a more crowded plate, where the worms touch each other, the model tends to lose 
 track of single worms. This is, however a general problem not only for SAM-2 but also other 
-segmentation models. This kind of mistakes can be manually corrected or one can avoid them 
+segmentation models. These kinds of mistakes can be manually corrected or one can avoid them 
 by using less crowded videos.
 
 In summary, SAM-2 did a good job segmenting the worms in a short time. The resulting masks 
