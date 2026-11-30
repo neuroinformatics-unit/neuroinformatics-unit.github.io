@@ -2,7 +2,7 @@
 
 ## GSoC NIU Projects 2026
 
-NIU is offering a variety of projects for GSoC 2026, organized under different software tools. Click on a project below learn more about the scope and requirements for each one. 
+NIU is offering a variety of projects for GSoC 2026, organized under different software tools. Click on a project below to learn more about the scope and requirements for each one. 
 
 A project can be one of three sizes: small (90 h), medium (175 h) or large (350 h). The standard coding period is 12 weeks for medium and large projects, and 8 weeks for small projects.
 
@@ -10,7 +10,7 @@ However, GSoC contributors can request in their proposal up to a 22-week coding 
 For more details please see our [main GSoC page](../index). Please also see our [application guidelines](../guidelines) and our [policy on the use of AI](../../ai_policy).
 
 Our GSoC ideas are based within specific, larger open source packages we develop. Some of these have specific project ideas associated with them. 
-Others do not yet have specific project ideas, but all on this list welcome ideas developed by GSoC participants. Please reach out to us via our [GSoc Zulip channel](https://neuroinformatics.zulipchat.com/#narrow/channel/487898-Google-Summer-of-Code) to discuss.
+Others do not yet have specific project ideas, but all on this list welcome ideas developed by GSoC participants. Please reach out to us via our [GSoC Zulip channel](https://neuroinformatics.zulipchat.com/#narrow/channel/487898-Google-Summer-of-Code) to discuss.
 
 ::: {admonition} Other projects
 :class: note
@@ -19,7 +19,7 @@ In 2026 we are particularly interested in:
 - Making our software more maintainable and reducing technical debt.
 - Making our tools more accessible to scientists. We are keen to help practicing scientists make their first contributions to open source.
 
-If you have any ideas within these themes, please reach out via our [GSoc Zulip channel](https://neuroinformatics.zulipchat.com/#narrow/channel/487898-Google-Summer-of-Code).
+If you have any ideas within these themes, please reach out via our [GSoC Zulip channel](https://neuroinformatics.zulipchat.com/#narrow/channel/487898-Google-Summer-of-Code).
 :::
 
 ## BrainGlobe 
@@ -48,7 +48,7 @@ BrainGlobe's tools are housed in many different GitHub repositories and are bund
 Large (~350 hours)
 
 ### Required skills
-Fluency with Python, and at least some experience with Github Actions and/or Python Packaging
+Fluency with Python, and at least some experience with GitHub Actions and/or Python Packaging
 
 #### Difficulty
 This project is well suited for an intermediate contributor to open source.
@@ -64,14 +64,14 @@ Extensive experience with GitHub Actions and structuring and publishing Python p
 
 
 :::{dropdown} {fas}`brain;sd-text-primary` Refactor `brainglobe-heatmap` to use atlas annotations rather than mesh slices for visualisation
-`brainglobe-heatmap` is BrainGlobe's tool to generate heatmap plots of atlases in 2 and 3D. It relies heavily on BrainGlobe's meshes, which can cause small imprecisions in visualising data. In 2D it also can fail to slice the meshes along a plane correctly. This could be improved by moving the heatmap functions to relies on the atlas annotations instead of the meshes. There are a number of additional refactoring improvements that could be done to `brainglobe-heatmap`.
+`brainglobe-heatmap` is BrainGlobe's tool to generate heatmap plots of atlases in 2 and 3D. It relies heavily on BrainGlobe's meshes, which can cause small imprecisions in visualising data. In 2D it also can fail to slice the meshes along a plane correctly. This could be improved by moving the heatmap functions to rely on the atlas annotations instead of the meshes. There are a number of additional refactoring improvements that could be done to `brainglobe-heatmap`.
 
 **Deliverables**
 * Refactor 2D plotting functionality to use atlas annotations instead of meshes
 * Tests for new functionality
 * Ensure any refactored functionality has docstrings
 * A blog on the [BrainGlobe website](https://brainglobe.info/blog/) about the work done
-* (Stretch goal) - further improvements to `brainglobe-heatmaps`
+* (Stretch goal) - further improvements to `brainglobe-heatmap`
 
 **Duration**
 Small (~90 hours)
@@ -125,7 +125,7 @@ Fluency with Python
 **Nice-to-haves**
 
 * Experience with [pytest](https://docs.pytest.org/en/stable/).
-* Experience with graphical user face libraries, in particular [napari](https://napari.org/stable/) and/or [Qt](https://www.qt.io/)
+* Experience with graphical user interface libraries, in particular [napari](https://napari.org/stable/) and/or [Qt](https://www.qt.io/)
 
 **Potential mentors**
 - [@alessandrofelder](https://github.com/alessandrofelder)
@@ -138,7 +138,7 @@ Fluency with Python
 :::
 
 :::{dropdown} {fas}`brain;sd-text-primary` Expand `cellfinder` to accept different types of input data (several or single channels, 2.5 dimensions)
-BrainGlobe's `cellfinder` tool allows researchers to detect fluorescent cells in whole-brain microscopy images. It requires whole-brain images of both a signal and a background channels as input, which not many researchers have. We'd like to expand the types of inputs `cellfinder` support to include brain slices (essentially 2D data) and single channel inputs (no background channel).
+BrainGlobe's `cellfinder` tool allows researchers to detect fluorescent cells in whole-brain microscopy images. It requires whole-brain images of both a signal and a background channel as input, which not many researchers have. We'd like to expand the types of inputs `cellfinder` supports to include brain slices (essentially 2D data) and single channel inputs (no background channel).
 
 
 **Deliverables**
@@ -186,7 +186,7 @@ Our working language is English, but our mentors for these projects also speak S
 :::{dropdown} {fas}`video;sd-text-primary` Adding I/O support for formats used in human motion tracking
 The `movement` package currently supports a variety of pose estimation formats commonly used in animal behaviour research. With this project, we would like to expand our support to file formats more commonly used in human pose estimation, such as:
 * [COCO](https://cocodataset.org/#format-data:~:text=2.-,Keypoint%20Detection,-A%20keypoint%20annotation)
-* Motion capture data formats (such as [bvh](https://research.cs.wisc.edu/graphics/Courses/cs-838-1999/Jeff/BVH.html), [c3d](https://www.c3d.org/),)
+* Motion capture data formats (such as [bvh](https://research.cs.wisc.edu/graphics/Courses/cs-838-1999/Jeff/BVH.html), [c3d](https://www.c3d.org/))
 * [motion-BIDS](https://bids.neuroimaging.io/) 
 * [MMPose](https://mmpose.readthedocs.io/en/latest/)
 * [FreeMocap](https://freemocap.org/)
@@ -393,7 +393,7 @@ Our working language is English, but our mentors for these projects also speak S
 
 :::{dropdown} {fas}`video;sd-text-primary` Expanding annotations support in `ethology`
 
-`ethology` is a package in early development, whose goal is to make it very easy to mix and match computer vision tools to analyse animal behaviour data. Currently, `ethology` supports loading and curating bounding box annotation datasets.We would like to expand the set of supported annotation types to include mask annotations, and add a UI interface for defining different annotation types in `napari`.
+`ethology` is a package in early development, whose goal is to make it very easy to mix and match computer vision tools to analyse animal behaviour data. Currently, `ethology` supports loading and curating bounding box annotation datasets. We would like to expand the set of supported annotation types to include mask annotations, and add a UI interface for defining different annotation types in `napari`.
 
 
 **Deliverables**
@@ -414,7 +414,7 @@ This project is well suited for an intermediate contributor to open source.
 
 **Required skills**
 <!-- What skills are required to complete this project? -->
-Fluency with Python, experience working with multi-dimensional arrays libraries such as [xarray](https://docs.xarray.dev/en/stable/index.html), and experience with [pytest](https://docs.pytest.org/en/stable/).
+Fluency with Python, experience working with multi-dimensional array libraries such as [xarray](https://docs.xarray.dev/en/stable/index.html), and experience with [pytest](https://docs.pytest.org/en/stable/).
 
 **Nice-to-haves**
 <!-- What skills are nice to have to complete this project? -->

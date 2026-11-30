@@ -1,7 +1,7 @@
 (track-brainglobe-2026)=
 # Track: BrainGlobe
 
-Modern microscopy techniques allow the acquisition of large-scale multidimensional datasets which enables unbiased investigation of brain structure and function. 
+Modern microscopy techniques allow the acquisition of large-scale multidimensional datasets which enable unbiased investigation of brain structure and function. 
 However, the analysis of such datasets often requires specialised computational tools and expertise.
 
 The [BrainGlobe Initiative](https://brainglobe.info) addresses this by providing easy-to-use tools to analyse large-scale brain histology data and transform it to a common coordinate space in a species agnostic manner.
