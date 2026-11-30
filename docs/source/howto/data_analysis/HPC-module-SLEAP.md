@@ -29,7 +29,7 @@ You may still want to offload GPU-intensive work to an HPC node (e.g. for more p
 
 (access-to-the-hpc-cluster)=
 ### Access to the HPC cluster
-Verify that you can access HPC gateway node (typing your `<SWC-PASSWORD>` both times when prompted):
+Verify that you can access the HPC gateway node (typing your `<SWC-PASSWORD>` both times when prompted):
 ```{code-block} console
 $ ssh <SWC-USERNAME>@ssh.swc.ucl.ac.uk
 $ ssh hpc-gw2
@@ -95,7 +95,7 @@ If you have not done so, please follow the relevant instructions on the
 [SWC internal wiki](https://liveuclac.sharepoint.com/sites/SSC/SitePages/SSC-SWC-Storage-Platform-Overview-198905992.aspx).
 
 We will also assume that the data you are working with are stored in a `ceph`
-directory to which you have access to. In the rest of this guide, we will use the path
+directory to which you have access. In the rest of this guide, we will use the path
 `/ceph/scratch/neuroinformatics-dropoff/SLEAP_HPC_test_data` which contains a SLEAP project
 for test purposes. You should replace this with the path to your own data.
 

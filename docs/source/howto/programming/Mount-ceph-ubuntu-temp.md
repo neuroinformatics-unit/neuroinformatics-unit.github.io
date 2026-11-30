@@ -27,7 +27,7 @@ You can check the full set of options for the `mount` command by running `mount 
 
 Make sure to replace the following for your particular case:
 - `//ceph-gw02.hpc.swc.ucl.ac.uk/neuroinformatics` with the path to your desired partition, e.g. `//ceph-gw02.hpc.swc.ucl.ac.uk/<LAB-NAME>`
-- `/media/ceph-neuroinformatics` with the path to the local mount point you created in the previous step.
+- `/mnt/ceph-neuroinformatics` with the path to the local mount point you created in the previous step.
 - `<SWC-USERNAME>` with your SWC username
 
 If the command is executed without errors you will be prompted for your SWC password.
@@ -49,7 +49,7 @@ Remember that because the mounting is temporary, the `ceph` partition will be un
 You can check that the partition is correctly unmounted by running `df -h` and verifying it does not show in the output.
 
 :::{warning}
-Do not use `sudo rm -r /media/ceph-neuroinformatics` to unmount, even though it looks like a local folder. This will delete files on `ceph`!
+Do not use `sudo rm -r /mnt/ceph-neuroinformatics` to unmount, even though it looks like a local folder. This will delete files on `ceph`!
 :::
 
 ## References

@@ -82,7 +82,7 @@ is the most popular tool for performing manual curation of spike sorting results
 A great [guide by Steve Lenzi](https://phy.readthedocs.io/en/latest/sorting_user_guide/) takes you
 through the key steps for manual curation.
 
-More recently, advances in the automating curation has been made in the
+More recently, advances in automating curation have been made in the
 [Bombcell package](https://github.com/Julie-Fabre/bombcell).
 
 SpikeInterface also maintains a set of quality metrics,
@@ -104,9 +104,9 @@ to get started.
 SpikeInterface
 is mainly focused on preprocessing, spike sorting and quality metrics.
 [Pynapple](https://github.com/pynapple-org/pynapple),
-[Elephant]( https://neuralensemble.org/elephant/),
+[Elephant](https://neuralensemble.org/elephant/),
 and [Nemos](https://github.com/flatironinstitute/nemos)
-all provide useful  toolboxes for analysing data post-sorting.
+all provide useful toolboxes for analysing data post-sorting.
 
 The [SpikeForest](https://doi.org/10.7554/eLife.55167)
 project is an excellent resource for assessing the performance of
