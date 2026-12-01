@@ -61,7 +61,7 @@ Experience with extracellular electrophysiology.
 
 [spikewrap](https://spikewrap.neuroinformatics.dev/) is a young project in the prototyping phase.
 Testing the package is not straightforward and requires access to GPU hardware and SLURM scheduling software
-on a high-performance compute (HPC) cluster. Currently, test suite is currently lagging development.
+on a high-performance compute (HPC) cluster. Currently, the test suite is lagging behind development.
 
 This project will involve developing a comprehensive test suite for running experimental pipelines in spikewrap.
 This will involve running all possible options the software supports on an HPC system, leveraging GPU, SLURM and 

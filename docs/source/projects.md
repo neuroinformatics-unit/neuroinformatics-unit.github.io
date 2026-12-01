@@ -141,7 +141,7 @@ workflows for common tasks such as linting, testing, and releasing Python projec
 
 (projects-collaborations)=
 ## Collaborative projects
-We also contribute to a number of other software projects lead by others.
+We also contribute to a number of other software projects led by others.
 ::::{grid} 1 1 1 1
 :gutter: 3
 

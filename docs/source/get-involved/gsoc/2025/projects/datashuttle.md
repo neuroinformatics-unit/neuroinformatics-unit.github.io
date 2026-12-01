@@ -13,7 +13,7 @@ and collaboration. ``datashuttle`` provides a Python API and terminal user inter
 to create, validate and transfer folders in a standardised way.
 
 Projects can be transferred between computer systems in ``datashuttle`` via SSH or mounting drives.
-We would like to support transfer to Google Drive or and Amazon Web Services (AWS) buckets.
+We would like to support transfer to Google Drive and Amazon Web Services (AWS) buckets.
 Under the hood ``datashuttle`` uses [RClone](https://rclone.org/), which already implements transfer to Google Drive and AWS.
 
 **Deliverables**
@@ -52,7 +52,7 @@ Experience with network data transfers (e.g. rsync, rclone, Google Drive, AWS)
 :::{dropdown} {fas}`database;sd-text-primary` Deploy datashuttle as installable package
 
 Currently, ``datashuttle`` requires conda to use. It would be great if the terminal-user-interface
-it could be deployed as an executable installation across Windows, macOS and Linux. This would make it
+could be deployed as an executable installation across Windows, macOS and Linux. This would make it
  accessible for those without coding experience.
 
 Unfortunately, [textual](https://github.com/Textualize/textual) renders poorly in native system terminals, and so would likely require also deploying a terminal to run in.
@@ -87,7 +87,7 @@ starting point is.
 Experience with Python
 
 **Nice-to-haves**
-Experience with created executable Python distributions (e.g. with PyInstaller).
+Experience with creating executable Python distributions (e.g. with PyInstaller).
 
 **Potential mentors**
 - [@JoeZiminski](https://github.com/JoeZiminski).
