@@ -115,13 +115,13 @@ You can view the available GPU types on the [SWC internal wiki](https://liveucla
 - *Example values:* `slurm.%x.%N.%j.out`, `slurm.MyAwesomeJob.out`
 
 :::{note}
-This file contains the output of the commands executed by the job (i.e. the messages that normally gets printed on the terminal).
+This file contains the output of the commands executed by the job (i.e. the messages that normally get printed on the terminal).
 :::
 
 ### Standard Error File
 - *Name:* `--error`
 - *Alias:* `-e`
-- *Description:* Specifies the file where the standard error (STDERR) will be written. In the example script above, it's set to slurm.%x.%N.%j.out, where %x is the job name, %N is the node name and %j is the job ID.
+- *Description:* Specifies the file where the standard error (STDERR) will be written. In the example script above, it's set to slurm.%x.%N.%j.err, where %x is the job name, %N is the node name and %j is the job ID.
 - *Example values:* `slurm.%N.%j.err`, `slurm.MyAwesomeJob.err`
 
 :::{note}

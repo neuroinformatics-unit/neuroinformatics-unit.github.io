@@ -35,7 +35,7 @@ If you are being harassed, notice that someone else is being harassed, or have a
 
 ## Procedure for Reporting Harassment
 
-1. Please contact any member of the code of the event organising committee, or the Head of the NIU, Adam Tyson (adam.tyson@ucl.ac.uk). This can be in person, via email or via a private message on Zulip.
+1. Please contact any member of the event organising committee, or the Head of the NIU, Adam Tyson (adam.tyson@ucl.ac.uk). This can be in person, via email or via a private message on Zulip.
 2. When reporting the event, try to gather as much information as available, but do not interview people about the incident. The committee member will assist you in writing the report/collecting information.
 3. The important information we need consists of:
    * Identifying information (name) of the participant doing the harassing 

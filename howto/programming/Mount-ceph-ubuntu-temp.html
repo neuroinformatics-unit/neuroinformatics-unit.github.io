@@ -712,7 +712,7 @@
 <p>Make sure to replace the following for your particular case:</p>
 <ul class="simple">
 <li><p><code class="docutils literal notranslate"><span class="pre">//ceph-gw02.hpc.swc.ucl.ac.uk/neuroinformatics</span></code> with the path to your desired partition, e.g. <code class="docutils literal notranslate"><span class="pre">//ceph-gw02.hpc.swc.ucl.ac.uk/&lt;LAB-NAME&gt;</span></code></p></li>
-<li><p><code class="docutils literal notranslate"><span class="pre">/media/ceph-neuroinformatics</span></code> with the path to the local mount point you created in the previous step.</p></li>
+<li><p><code class="docutils literal notranslate"><span class="pre">/mnt/ceph-neuroinformatics</span></code> with the path to the local mount point you created in the previous step.</p></li>
 <li><p><code class="docutils literal notranslate"><span class="pre">&lt;SWC-USERNAME&gt;</span></code> with your SWC username</p></li>
 </ul>
 <p>If the command is executed without errors you will be prompted for your SWC password.</p>
@@ -735,7 +735,7 @@
 <p>You can check that the partition is correctly unmounted by running <code class="docutils literal notranslate"><span class="pre">df</span> <span class="pre">-h</span></code> and verifying it does not show in the output.</p>
 <div class="admonition warning">
 <p class="admonition-title">Warning</p>
-<p>Do not use <code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">rm</span> <span class="pre">-r</span> <span class="pre">/media/ceph-neuroinformatics</span></code> to unmount, even though it looks like a local folder. This will delete files on <code class="docutils literal notranslate"><span class="pre">ceph</span></code>!</p>
+<p>Do not use <code class="docutils literal notranslate"><span class="pre">sudo</span> <span class="pre">rm</span> <span class="pre">-r</span> <span class="pre">/mnt/ceph-neuroinformatics</span></code> to unmount, even though it looks like a local folder. This will delete files on <code class="docutils literal notranslate"><span class="pre">ceph</span></code>!</p>
 </div>
 </section>
 </section>

@@ -133,7 +133,7 @@ Initialising the GIN local repository (with `gin create` or `gin init`) will cre
    You may want to lock the data to save space locally or to prevent editing in the future — see the section on [File locking](#file-locking) for further details.
 
 :::{tip}
- - Use `gin ls` to check on the current status of the GIN repository (if your are familiar with `git`, is is somewhat equivalent to `git status`). The file status acronyms used in the output are described [here](https://gin.g-node.org/G-Node/Info/wiki/GIN+CLI+Help#list-the-sync-status-of-files-in-the-local-repository).
+ - Use `gin ls` to check on the current status of the GIN repository (if you are familiar with `git`, it is somewhat equivalent to `git status`). The file status acronyms used in the output are described [here](https://gin.g-node.org/G-Node/Info/wiki/GIN+CLI+Help#list-the-sync-status-of-files-in-the-local-repository).
  - Use `gin sync` to sync the changes bi-directionally between the local and the remote GIN repository.
  - If the output from `gin ls` doesn't look right (e.g., files already uploaded to the GIN server appear under `Locally modified (unsaved)`), try running `gin sync` and check the status again.
  - To logout from the GIN CLI session in the terminal, run `gin logout`.
@@ -172,7 +172,7 @@ To download a dataset from the GIN server to a local machine, follow these steps
    $ gin get <remote-repository-location>
    ```
 
-   This command will clone to repository to the current working directory, and download the large files in your dataset as lightweight placeholders.
+   This command will clone the repository to the current working directory, and download the large files in your dataset as lightweight placeholders.
 
 2. To download the content of the placeholder files, run:
    ```
@@ -361,7 +361,7 @@ Indeed, when we `gin download` a repository from the GIN server, we get a local 
 - If we want to create (or update) a GIN repository, we would initialise (or clone) it locally, add files and commit the changes.
 - When committing, the data is "copied" from the working directory to the git annex. You can verify this by checking the size of the `.git` folder before and after running `git commit`.
 - When we lock the data with `gin lock <path-to-data>`, the files in the working directory are replaced with symlinks to the git annex content.
-- If after locking the data we commit the state change and upload the changes to the GIN server., the files will stay locked for any future retrievals of the repository.
+- If after locking the data we commit the state change and upload the changes to the GIN server, the files will stay locked for any future retrievals of the repository.
 :::
 
 

@@ -24,7 +24,7 @@ We will then proceed to work on hands-on tutorials to
 - Process big imaging data lazily and in-parallel with `dask`
 
 __Thursday afternoon:__
-The community side of the track will start with a very short introduction to existing community efforts in both software engineering [^1]_, imaging[^2]_ and image analysis[^3]_.
+The community side of the track will start with a very short introduction to existing community efforts in both software engineering[^1], imaging[^2] and image analysis[^3].
 The participants will then join small discussion groups of their choice circling around the wider question: Where next for careers and community in Big Imaging Data?
 The discussions will then be fed back to the wider group, and result in the publication of a blog after the course.
 
@@ -59,7 +59,7 @@ We expect that participant-led ideas emerging from this track may inspire collab
 
 ### Related
 
-If you're interested analysis tools for whole-organ imaging (particularly brains), you might also benefit from attending the preceding two-day [BrainGlobe main track](brainglobe.md).
+If you're interested in analysis tools for whole-organ imaging (particularly brains), you might also benefit from attending the preceding two-day [BrainGlobe main track](brainglobe.md).
 
 
 [^1]: community initiatives around e.g. the [Software Sustainability Institute](https://www.software.ac.uk/), the [Society for Research Software Engineering](https://society-rse.org/about/history/), and The Hidden REF.

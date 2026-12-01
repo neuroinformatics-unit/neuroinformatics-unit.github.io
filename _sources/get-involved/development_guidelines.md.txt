@@ -18,7 +18,7 @@ This facilitates collaboration and encourages good software development practice
 
 * All changes to a codebase must be via a 
 [Pull Request (PR)](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests) approved by another member of the team. 
-How detailed the review should be will depend depends on the changes made, and the current status of the project. E.g. 
+How detailed the review should be will depend on the changes made, and the current status of the project. E.g. 
 a brand new, exploratory project may not need every line of code checked in detail, but a heavily used community project may do.
 
 * All software is developed in branches. When developing a new feature, or planning to make substantive changes 
@@ -96,7 +96,7 @@ guidelines:
 * Ensure all communication is in the most appropriate place (i.e. discuss proposed changes within the relevant issue or PR).
 * Make sure to [link issues to PRs](https://docs.github.com/en/issues/tracking-your-work-with-issues/using-issues/linking-a-pull-request-to-an-issue).
 * Do not unnecessarily duplicate information. When you have raised a PR, all the relevant people will be notified. 
-Please do not post about the PR in the issue (linking the PR is sufficient), or post about in Zulip unless there is a specific aspect to discuss outside the PR.
+Please do not post about the PR in the issue (linking the PR is sufficient), or post about it in Zulip unless there is a specific aspect to discuss outside the PR.
 * Please avoid sending reminders to core developers unless at least two weeks has passed without communication. The maintainers are busy and often have a very large backlog of notifications. 
 * If you are a new contributor, you do not need to be assigned an issue before getting started. We typically only assign issues to core developers. If you would like to work on something, just open a draft PR that links back to the issue.
 

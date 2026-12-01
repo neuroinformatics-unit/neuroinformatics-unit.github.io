@@ -804,7 +804,7 @@ In an existing directory</label><div class="sd-tab-content docutils" id="sd-tab-
 <div class="admonition tip">
 <p class="admonition-title">Tip</p>
 <ul class="simple">
-<li><p>Use <code class="docutils literal notranslate"><span class="pre">gin</span> <span class="pre">ls</span></code> to check on the current status of the GIN repository (if your are familiar with <code class="docutils literal notranslate"><span class="pre">git</span></code>, is is somewhat equivalent to <code class="docutils literal notranslate"><span class="pre">git</span> <span class="pre">status</span></code>). The file status acronyms used in the output are described <a class="reference external" href="https://gin.g-node.org/G-Node/Info/wiki/GIN+CLI+Help#list-the-sync-status-of-files-in-the-local-repository">here</a>.</p></li>
+<li><p>Use <code class="docutils literal notranslate"><span class="pre">gin</span> <span class="pre">ls</span></code> to check on the current status of the GIN repository (if you are familiar with <code class="docutils literal notranslate"><span class="pre">git</span></code>, it is somewhat equivalent to <code class="docutils literal notranslate"><span class="pre">git</span> <span class="pre">status</span></code>). The file status acronyms used in the output are described <a class="reference external" href="https://gin.g-node.org/G-Node/Info/wiki/GIN+CLI+Help#list-the-sync-status-of-files-in-the-local-repository">here</a>.</p></li>
 <li><p>Use <code class="docutils literal notranslate"><span class="pre">gin</span> <span class="pre">sync</span></code> to sync the changes bi-directionally between the local and the remote GIN repository.</p></li>
 <li><p>If the output from <code class="docutils literal notranslate"><span class="pre">gin</span> <span class="pre">ls</span></code> doesn’t look right (e.g., files already uploaded to the GIN server appear under <code class="docutils literal notranslate"><span class="pre">Locally</span> <span class="pre">modified</span> <span class="pre">(unsaved)</span></code>), try running <code class="docutils literal notranslate"><span class="pre">gin</span> <span class="pre">sync</span></code> and check the status again.</p></li>
 <li><p>To logout from the GIN CLI session in the terminal, run <code class="docutils literal notranslate"><span class="pre">gin</span> <span class="pre">logout</span></code>.</p></li>
@@ -835,7 +835,7 @@ If the local repository doesn’t exist</label><div class="sd-tab-content docuti
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span>$ gin get &lt;remote-repository-location&gt;
 </pre></div>
 </div>
-<p>This command will clone to repository to the current working directory, and download the large files in your dataset as lightweight placeholders.</p>
+<p>This command will clone the repository to the current working directory, and download the large files in your dataset as lightweight placeholders.</p>
 </li>
 <li><p>To download the content of the placeholder files, run:</p>
 <div class="highlight-default notranslate"><div class="highlight"><pre><span></span>$ gin download --content
@@ -1031,7 +1031,7 @@ functionalities like caching the downloaded data, verifying cryptographic hashes
 <li><p>If we want to create (or update) a GIN repository, we would initialise (or clone) it locally, add files and commit the changes.</p></li>
 <li><p>When committing, the data is “copied” from the working directory to the git annex. You can verify this by checking the size of the <code class="docutils literal notranslate"><span class="pre">.git</span></code> folder before and after running <code class="docutils literal notranslate"><span class="pre">git</span> <span class="pre">commit</span></code>.</p></li>
 <li><p>When we lock the data with <code class="docutils literal notranslate"><span class="pre">gin</span> <span class="pre">lock</span> <span class="pre">&lt;path-to-data&gt;</span></code>, the files in the working directory are replaced with symlinks to the git annex content.</p></li>
-<li><p>If after locking the data we commit the state change and upload the changes to the GIN server., the files will stay locked for any future retrievals of the repository.</p></li>
+<li><p>If after locking the data we commit the state change and upload the changes to the GIN server, the files will stay locked for any future retrievals of the repository.</p></li>
 </ul>
 </div>
 </details><!-- ## Other useful tips

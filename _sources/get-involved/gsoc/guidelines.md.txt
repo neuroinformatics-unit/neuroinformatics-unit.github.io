@@ -7,7 +7,7 @@ These tips were originally based on the [OpenAstronomy guidelines](https://opena
 
     Open source work is done and communicated in public - the idea here is to demonstrate that you can do this! Join our [Zulip](https://neuroinformatics.zulipchat.com/), or browse through our GitHub repositories - you can find a full list of the NIU repositories under the [NIU GitHub organisation](https://github.com/neuroinformatics-unit) and the [BrainGlobe](https://github.com/brainglobe) one. Read, ask questions, get to know the people involved, and participate in discussions. 
     
-    Introduce yourself, and feel free to can ask questions about specific projects, the development process, recommended readings or the community. If you are not familiar with Zulip, have a look at this [quick guide](https://zulip.com/help/getting-started-with-zulip) first.
+    Introduce yourself, and feel free to ask questions about specific projects, the development process, recommended readings or the community. If you are not familiar with Zulip, have a look at this [quick guide](https://zulip.com/help/getting-started-with-zulip) first.
 
     Although we love to hear from you, please don't ask questions for the sake of "getting noticed". We're happy to help out, but we unfortunately cannot guide every potential applicant through the process.
 

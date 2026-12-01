@@ -4,8 +4,8 @@ blog/datashuttle_gsoc2025.md:103: [redirected permanently] http://github.com/sea
 get-involved/languages_frameworks.md:25: [redirected permanently] https://beta.ruff.rs/docs/ to https://docs.astral.sh/ruff/
 blog/datashuttle_gsoc2025.md:147: [redirected permanently] https://cloud.google.com/iam/docs/service-account-overview to https://docs.cloud.google.com/iam/docs/service-account-overview
 open-software-summer-school/2026/animals-in-motion.md:37: [redirected permanently] https://deeplabcut.org/ to https://mlabofai.org/deeplabcut
-blog/trusted-by-design_part3.md:47: [redirected permanently] https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/ to https://docs.github.com/en/pull-requests
 get-involved/development_guidelines.md:19: [redirected permanently] https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/proposing-changes-to-your-work-with-pull-requests/about-pull-requests to https://docs.github.com/en/pull-requests/reference/pull-requests
+blog/trusted-by-design_part3.md:47: [redirected permanently] https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/ to https://docs.github.com/en/pull-requests
 get-involved/languages_frameworks.md:19: [redirected with Found] https://docs.pytest.org to https://docs.pytest.org/en/stable/
 howto/open_science/Data-sharing.md:65: [redirected permanently] https://ebrains.eu/service/share-data to https://ebrains.eu/data-tools-services/data-knowledge/share-data
 open-software-summer-school/2027/application_questions.md:3: [redirected with Found] https://forms.gle/FSFNQ8tLL1yQGW3x5 to https://docs.google.com/forms/d/e/1FAIpQLSd6o8Wi2cAzBQKS8eB-w3fPY4rIxS4z9PDxL9kUjgCe3mveuA/viewform?usp=send_form
@@ -30,13 +30,13 @@ howto/open_science/Licensing.md:21: [redirected permanently] https://tldrlegal.c
 publications.md:124: [redirected permanently] https://ucl.ac.uk/news/2026/apr/scientists-map-migratory-bird-brain to https://www.ucl.ac.uk/news/2026/apr/scientists-map-migratory-bird-brain
 get-involved/gsoc/2026/index.md:165: [redirected permanently] https://www.dask.org/ to https://dask.org/
 get-involved/gsoc/2025/projects/movement.md:46: [redirected permanently] https://www.kalmanfilter.net/default.aspx to https://kalmanfilter.net/
-howto/electrophysiology/resources.md:78: [redirected permanently] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5244825/ to https://pmc.ncbi.nlm.nih.gov:443/articles/PMC5244825/
 howto/electrophysiology/resources.md:28: [redirected permanently] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC4674014/ to https://pmc.ncbi.nlm.nih.gov:443/articles/PMC4674014/
+howto/electrophysiology/resources.md:78: [redirected permanently] https://www.ncbi.nlm.nih.gov/pmc/articles/PMC5244825/ to https://pmc.ncbi.nlm.nih.gov:443/articles/PMC5244825/
 blog/neuroblueprint.md:95: [redirected permanently] https://www.nwb.org/ to https://nwb.org/
-resources/code_of_conduct.md:109: [redirected permanently] https://www.software.ac.uk/cw25-attendee-procedure-reporting-harassment to https://www.software.ac.uk/attendee-procedure-reporting-harassment
-about.md:7: [redirected permanently] https://www.ucl.ac.uk/gatsby/gatsby-computational-neuroscience-unit to https://www.ucl.ac.uk/life-sciences/gatsby
 about.md:18: [redirected permanently] https://www.ucl.ac.uk/advanced-research-computing/advanced-research-computing-centre to https://www.ucl.ac.uk/research-innovation/advanced-research-computing
+resources/code_of_conduct.md:109: [redirected permanently] https://www.software.ac.uk/cw25-attendee-procedure-reporting-harassment to https://www.software.ac.uk/attendee-procedure-reporting-harassment
 howto/electrophysiology/resources.md:37: [redirected permanently] https://www.ucl.ac.uk/brain-sciences/research/neuropixels/training/2025-neuropixels-course to https://www.ucl.ac.uk/brain-sciences/neuropixels/training/2025-neuropixels-course
+about.md:7: [redirected permanently] https://www.ucl.ac.uk/gatsby/gatsby-computational-neuroscience-unit to https://www.ucl.ac.uk/life-sciences/gatsby
 publications.md:92: [redirected with See Other] https://youtu.be/GXBQsqqZZTg?si=0bt5Q_lGY8GXw6dx to https://www.youtube.com/watch?si=0bt5Q_lGY8GXw6dx&v=GXBQsqqZZTg&feature=youtu.be
 publications.md:97: [redirected with See Other] https://youtu.be/ck-2vNR7qwo?si=awOA9sEw7xRl9-Nf to https://www.youtube.com/watch?si=awOA9sEw7xRl9-Nf&v=ck-2vNR7qwo&feature=youtu.be
 publications.md:87: [redirected with See Other] https://youtu.be/yER8ynNdJcE?si=9_9eTJv--0GZMntn to https://www.youtube.com/watch?si=9_9eTJv--0GZMntn&v=yER8ynNdJcE&feature=youtu.be
