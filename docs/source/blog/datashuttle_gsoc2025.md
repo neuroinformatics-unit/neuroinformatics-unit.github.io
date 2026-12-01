@@ -115,7 +115,7 @@ In addition to writing code, I performed code review for about 10 PRs, for which
 :width: 80%
 :class: only-light
 ```
-<p style="text-align:center;margin:8px;color:#9c9c9c;font-style:italic">Setting up a new project with Google Drive storage option</p>
+<p style="text-align:center;margin:8px;color:##9c9c9c;font-style:italic">Setting up a new project with Google Drive storage option</p>
 
 <br>
 
@@ -130,7 +130,7 @@ In addition to writing code, I performed code review for about 10 PRs, for which
 :width: 80%
 :class: only-light
 ```
-<p style="text-align:center;margin:8px;color:#9c9c9c;font-style:italic">Transferring data using <code>datashuttle</code></p>
+<p style="text-align:center;margin:8px;color:##9c9c9c;font-style:italic">Transferring data using <code>datashuttle</code></p>
 
 ## Challenges / Learnings
 

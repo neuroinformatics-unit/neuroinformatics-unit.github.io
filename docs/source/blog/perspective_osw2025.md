@@ -29,7 +29,7 @@ I also enjoyed the Big Imaging Data track more than I thought I would. I was alr
 
 While OSW centered around [BrainGlobe](https://brainglobe.info/) and [Movement](https://movement.neuroinformatics.dev/latest/index.html), two of neuroscience-focussed packages maintained by the [Neuroinformatics Unit](https://neuroinformatics.dev/), the event had a surprisingly vast amount of event variety (one might not expect). Towards the end of the week, sessions on career discussions, fundamentals of version control with Git, and even a speed blogging event were weaved together in extremely attractive program for all types of profiles and experience levels.
 
-Although not part of the official program, I appreciated how the NIU team thought of organizing a few social events in the evenings, which were perfect to unwind and get to know each other better. There was a social activity every evening of the week, from a walk through Hyde Park to an OSW-inspired pub quiz, to even some code-along synthetic music event in a pub! Thank you for that, it was surely something!
+Although not part of the official program, I appreciated how the NIU team thought of organizing a few social events in the evenings, which were perfect to unwind and get to know each other better. There was a social activity every evening of the week, from a walk through Hyde Park to a OSW-inspired pub quiz, to even some code-along synthetic music event in a pub! Thank you for that, it was surely something!
 
 Overall, the program was extremely well thought out and organized, with a perfect balance between lectures, hands-on exercises, breaks, and social events. A few details to iron out are always there, but that's to be expected for a first edition of an event.
 
@@ -47,11 +47,11 @@ It's pretty clear by now that I had a great time at OSW, but I wanted to highlig
 
 SWC was a great hosting venue, with a great location in the heart of London, and all you need to run a successful event. There were a few hiccups here and there (like Wifi, plugs and moving between floors for different sessions), but nothing that would have ruined the experience.
 
-I need to highlight the food. I am not exaggerating when I say that the food was wonderful, and it was _sooo much_. We were spoiled with a good variety for all lunches and coffee breaks, and there were always leftovers as it was _sooo much_ food. Thank you to the catering team, you made us all very happy and well fed!
+I need to highlight the food. I am not exaggerating when I say that the food was wonderful, and it was _sooo much_. We were spoiled with a good variety for all lunches and coffee breaks, and there was always leftovers as it was _sooo much_ food. Thank you to the catering team, you made us all very happy and well fed!
 
 I also personally loved the use of [Zulip](https://zulip.com/) as a communication tool during the event. It was perfect for asking questions, sharing resources, and interacting with other participants and instructors, also real-time or outside the sessions. Instructors were very responsive and the fact that the [Zulip channel](https://neuroinformatics.zulipchat.com/) will stay alive and open after the event makes it easier to keep in touch with everyone and reducing the barrier to create discussions and to contribute to projects. I know some people might find it a bit overwhelming or clunky at first, but I personally found it very useful and relatively easy to get used to.
 
-I finally want to bring up again the inclusivity topic. My main struggle point of many social events is to start conversations, break the ice and get to know people. The NIU team made it so easy to avoid all the typical social barriers, with a few tips:
+I finally want to bring up again the inclusivity topic. My main struggle point of many social events is to start conversations, break the ice and get to know people. The NIU team, made it so easy to avoid all the typical social barriers, with a few tips:
 
 1. My favorite new social rule: [**the Pacman Rule**](https://psychsafety.com/the-pac-man-rule/)
 2. Stickers for names
@@ -60,15 +60,15 @@ I finally want to bring up again the inclusivity topic. My main struggle point o
 5. General positive vibes in regards to mistakes, questions and learning
 
 ## The Extra Stuff
-Let's conclude with a few extra things, that made the whole thing even more special!
+Let's conclude with a few extra things, that made the whole things even more special!
 
-As part of the program, we had a chance to visit the [Advanced Microscopy Facility](https://swcmicroscopy.com/) at SWC, which as a microscopist and image analyst was awesome. I loved seeing the few-in-the-world serial section imaging systems, how the team works together and the excellent support they provide to the neuroscientists.
+As part of the program, we had a chance to visit the [Advanced Microscopy Facility](https://swcmicroscopy.com/) at SWC, which as a microscopist and image analysis was awesome. I loved seeing the few-in-the-world serial section imaging systems, how the team works together and the excellent support they provide to the neuroscientists.
 
 At some point during the week, we made a second visit to the facility, in which we had the chance to see a real crab brain recently being extracted and prepared! Who would have guessed?!
 
 It was unexpectedly fun to work in groups on the speed blogging event at the end of the week. I kid you not when I say I have never seen so many experts in one room so focused on writing their piece of text. So much in fact that barely anyone got coffee during the breaks! I am very curious to see the final results of such blogs, there is the chance that some of them will be published in the [Software Sustainability Institute](https://www.software.ac.uk/) website or even on the [FocalPlane blog](https://focalplane.biologists.com/)!
 
 ## Conclusion
-Without exaggeration, I came home a little changed person. Not only I learned how to be a better programmer, software developer and open-source contributor, but I also learned how to be a better scientist, educator and an overall human being.
+Without exaggeration, I came home a little changed person. Not only I learned how to be a better programmer, software developed and open-source contributor, but I also learned how to be a better scientist, educator and a overall human being.
 
 I learned so much, met so many great people, and had a lot of fun. I am very grateful to the NIU team for organizing such a fantastic event, and I am already looking forward to the next edition of OSW!

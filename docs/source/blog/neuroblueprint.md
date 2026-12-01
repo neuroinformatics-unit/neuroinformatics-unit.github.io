@@ -28,7 +28,7 @@ often re-coding pipelines from scratch and in isolation.
 
 The lack of data standardisation in systems neuroscience
 is a major obstacle to realising the benefits of automation.
-Have you ever borrowed a colleague's analysis script, only to spend
+Have you ever borrowed a colleagues' analysis script, only to spend
 the next few hours changing the code structure to fit your data?
 Lack of data standardisation wastes time, prohibits effective 
 collaboration and at worst leads to mistakes in analysis and reporting.
@@ -61,7 +61,7 @@ In general, **good data management is hard**.  Trying to get everyone on the sam
 from the big-picture goals, especially in the non-stop world of research. Scientists tend to be diligent folks and 
 usually kick off a project with a neat system for keeping their data in order. But as the project picks up speed, 
 deadlines get tighter, and without a clear plan to stick to, that neat system begins to fray at the edges. Before 
-you know it, things get messy, things get misplaced, and what was once clear is now a fog.
+you know it, things get messy, things gets misplaced, and what was once clear is now a fog.
 
 ```{image} /_static/blog_images/neuroblueprint/data-organisation-over-time.jpg
 :align: center
