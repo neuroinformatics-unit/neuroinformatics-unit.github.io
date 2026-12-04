@@ -1,5 +1,8 @@
 # Projects
-A summary of some of the Neuroinformatics Unit projects.
+A summary of some of the Neuroinformatics Unit projects. 
+
+If you use any of these tools, or collaborate with us, please read our guidelines on 
+[crediting the Neuroinformatics Unit](target-crediting).
 
 (projects-neuroanatomy)=
 ## Neuroanatomy
