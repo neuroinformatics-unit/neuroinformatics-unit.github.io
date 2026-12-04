@@ -1,5 +1,6 @@
 # Projects
-A summary of some of the Neuroinformatics Unit projects.
+A summary of some of the Neuroinformatics Unit projects. Information about the usage of these tools can be found 
+at our [Open Source Software Dashboard](https://dashboard.neuroinformatics.dev).
 
 (projects-neuroanatomy)=
 ## Neuroanatomy
