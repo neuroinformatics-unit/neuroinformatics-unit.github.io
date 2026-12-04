@@ -1,3 +1,4 @@
+(target-summer-school)=
 # Open Software Summer School
 
 We are excited to announce the third **NIU Open Software Summer School**, taking
