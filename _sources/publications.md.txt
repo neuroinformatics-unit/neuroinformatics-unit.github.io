@@ -27,13 +27,13 @@ Zhang, L., Lam, B. Y. K., Saeedi, A., Webb, L., **Felder, A., Sirmpilatze, N., T
 :::
 
 :::{grid-item-card}
-:link: https://doi.org/10.48550/arXiv.2505.16882
-Duporge, I., **Minano, S., Sirmpilatze, N., Tatarnikov, I.**, Wolf, S., **Tyson, A. L.**, Rubenstein, D. (2025) "Tracking the Flight: Exploring a Computational Framework for Analyzing Escape Responses in Plains Zebra (Equus quagga)" *arXiv* 2505.16882, doi.org/10.48550/arXiv.2505.16882
+:link: https://doi.org/10.32470/b9gnka0
+Carrasco-Davis, R., Dominé, C. C. J., Hollingsworth, L., Jarvis, D., **Tyson, A. L., Sirmpilatze, N.**, Barry, C., Saxe, A. M. (2026) "NeuralPlayground: A Standardised Environment for Evaluating Models of Hippocampus and Entorhinal Cortex" *Proceedings of the Cognitive Computational Neuroscience Conference 2026*, doi.org/10.32470/b9gnka0
 :::
 
 :::{grid-item-card}
-:link: https://doi.org/10.1101/2024.03.06.583699
-Domine, C. C. J., Carrasco-Davis, R., Hollingsworth L., **Sirmpilatze, N., Tyson, A. L.**, Jarvis, D., Barry, C., Saxe, A. M. (2024) “NeuralPlayground: A Standardised Environment for Evaluating Models of Hippocampus and Entorhinal Cortex” *bioRxiv*, doi.org/10.1101/2024.03.06.583699
+:link: https://doi.org/10.48550/arXiv.2505.16882
+Duporge, I., **Minano, S., Sirmpilatze, N., Tatarnikov, I.**, Wolf, S., **Tyson, A. L.**, Rubenstein, D. (2025) "Tracking the Flight: Exploring a Computational Framework for Analyzing Escape Responses in Plains Zebra (Equus quagga)" *arXiv* 2505.16882, doi.org/10.48550/arXiv.2505.16882
 :::
 ::::
 
