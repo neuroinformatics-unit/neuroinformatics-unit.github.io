@@ -23,10 +23,13 @@ We have an ongoing collaboration with the [Keshavarzi Laboratory](https://www.ke
 We work with a number of labs to build anatomical atlases, including 
 [Henrik Mouritsen](https://uol.de/en/ibu/animal-navigation/staff/henrik-mouritsen) at the University of Oldenburg and 
 [Pascal Malkemper](https://mpinb.mpg.de/en/research-groups/groups/neurobiology-of-magnetoreception/research-focus.html) at the Max Planck Institute for Neurobiology of Behavior – caesar.
+
+If you would like to work with us, please read about [how we collaborate with external labs](get-involved/collaborating).
+
 ## Contact
 For help and support with individual tools, or just to get in touch, please use our [Zulip](https://neuroinformatics.zulipchat.com/).
 
-Alternatively, please <a href="mailto:adam.tyson@ucl.ac.uk ?subject=Neuroinformatics Unit">email Adam Tyson</a>.
+Alternatively, please <a href="mailto:adam.tyson@ucl.ac.uk?subject=Neuroinformatics%20Unit">email Adam Tyson</a>.
 
 ## Location
 

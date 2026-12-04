@@ -15,6 +15,10 @@ These include our [general development guidelines](development_guidelines) and
 
 Please also read our [policy on AI contributions](ai_policy).
 
+## Collaborating with us
+If you are based outside SWC and GCNU and would like to work with us, e.g. on a new feature or a new project, 
+please see [how we collaborate with external labs](collaborating).
+
 ## Internships
 We offer a number of paid internships each year, through established programs such as 
 [Google Summer of Code](gsoc/index) and [In2research](https://in2scienceuk.org/our-programmes/in2research/). 
@@ -25,7 +29,7 @@ We usually do not have any full time positions available. As and when these are 
 and via social media and Zulip.
 
 If you would like to discuss applying for funding to work with us (e.g. a personal fellowship), 
-please <a href="mailto:adam.tyson@ucl.ac.uk ?subject=Fellowship">email Adam Tyson</a>.
+please <a href="mailto:adam.tyson@ucl.ac.uk?subject=Fellowship">email Adam Tyson</a>.
 
 ## Further details
 ```{toctree}
@@ -33,5 +37,6 @@ please <a href="mailto:adam.tyson@ucl.ac.uk ?subject=Fellowship">email Adam Tyso
 development_guidelines
 languages_frameworks
 ai_policy
+collaborating
 gsoc/index
 ```
