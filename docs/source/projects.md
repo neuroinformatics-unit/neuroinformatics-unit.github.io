@@ -1,5 +1,7 @@
 # Projects
-A summary of some of the Neuroinformatics Unit projects. 
+
+A summary of some of the Neuroinformatics Unit projects. Information about the usage of these tools can be found 
+at our [Open Source Software Dashboard](https://dashboard.neuroinformatics.dev).
 
 If you use any of these tools, or collaborate with us, please read our guidelines on 
 [crediting the Neuroinformatics Unit](target-crediting).
