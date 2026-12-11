@@ -14,6 +14,7 @@ The Neuroinformatics Unit runs the Software Skills program at SWC & GCNU, coveri
 ```{toctree}
 :maxdepth: 1
 code_of_conduct
+crediting
 ```
 
 
