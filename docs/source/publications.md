@@ -1,5 +1,9 @@
 # Publications & Media
 
+::: {tip}
+If you use our software, or we have contributed to your research, please see our guidelines on [crediting the Neuroinformatics Unit](target-crediting).
+:::
+
 ## Papers and preprints
 
 ### Neuroinformatics Unit publications
