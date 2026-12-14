@@ -22,7 +22,7 @@ Senior Research Software Engineer
 :::
 
 :::{grid-item-card} Niko Sirmpilatze
-:img-top: _static/niko_sirmpilatze.png
+:img-top: _static/niko_sirmpilatze.jpeg
 :link: https://github.com/niksirbi
 
 Senior Research Software Engineer
